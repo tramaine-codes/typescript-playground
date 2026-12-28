@@ -5,5 +5,4 @@ const text = html`
   <div>Hello Word!</div>
 `;
 
-// biome-ignore lint/suspicious/noConsoleLog: <explanation>
 console.log(render(text));

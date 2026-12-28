@@ -1,6 +1,7 @@
 # TypeScript Playground
 
-This is a project for exploring the [TypeScript](https://www.typescriptlang.org/) programming language.
+This is a project for exploring the
+[TypeScript](https://www.typescriptlang.org/) programming language.
 
 ## Prerequisites
 
@@ -13,7 +14,7 @@ Ensure the following requirements are met prior to usage:
 1. Clone the repository
 
 ```bash
-git clone git@github.com:tgillus/typescript-playground.git
+git clone git@github.com:tramaine-codes/typescript-playground.git
 ```
 
 2. Install dependencies

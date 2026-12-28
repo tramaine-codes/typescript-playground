@@ -1,3 +1,3 @@
 import { test } from 'bun:test';
 
-test.todo('write tests');
+test.todo('write tests', () => {});
